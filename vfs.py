@@ -5,7 +5,7 @@ import os
 import sys
 import base64
 import csv
-
+#новый комментарий
 class VFSNode:
     def __init__(self, Name, NodeType="directory", Content=None, Parent=None):
         self.Name = Name
